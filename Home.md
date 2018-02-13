@@ -1,6 +1,6 @@
 Welcome to the tg wiki!
 
-Why? (Motivation)
-What? (Introduction)
+Why? [Motivation](TG Motivation)
+What? [Introduction](TG Introduction)
 
 
