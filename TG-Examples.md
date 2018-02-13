@@ -2,7 +2,7 @@
 
 ## TGML example with verse-by-verse and word-by-word tiers 
 
-<A name="GG"></A>
+<A name="GG"></A><PRE>
 <TGML in="tg.examples.txt#GG">
 <head name="Guru Gita excerpt"></head>
 <tier tn=Roman_S type=chunk:sentence,language:sanskrit,charset:utf8>
@@ -83,6 +83,7 @@
 </tier>
 </tier>
 </body>
+</PRE>
 
 ##  some ancillary data, dictionary-like
 
