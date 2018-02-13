@@ -2,7 +2,7 @@
 
 Why TG's? [Motivation](https://github.com/tcveatch/tg/wiki/TG-Motivation)  
 What? [Introduction](https://github.com/tcveatch/tg/wiki/TG-Introduction)  
-[Define TG](https://github.com/tcveatch/tg/wiki/TG-Definition)  
+[Define TG's](https://github.com/tcveatch/tg/wiki/TG-Definition)  
 [TG Examples](https://github.com/tcveatch/tg/wiki/TG-Examples)  
 [Apps](https://github.com/tcveatch/tg/wiki/TG-Apps)
 [Workflow](https://github.com/tcveatch/tg/wiki/TG-Workflow)
