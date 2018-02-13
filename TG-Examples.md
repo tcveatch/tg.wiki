@@ -1,9 +1,6 @@
-Examples of TGs:
+# Examples of TGs:
 
--------------------------------------------------------------------
----------------------------- A TG with ----------------------------
--------------- verse-by-verse and word-by-word tiers -------------- 
--------------------------------------------------------------------
+## TGML example with verse-by-verse and word-by-word tiers 
 
 <A name="GG"></A>
 <TGML in="tg.examples.txt#GG">
@@ -86,9 +83,9 @@ Examples of TGs:
 </tier>
 </tier>
 </body>
--------------------------------------------------------------------
----------------------- and some ancillary data --------------------
--------------------------------------------------------------------
+
+##  some ancillary data, dictionary-like
+
 <dictionary Sanskrit English>
    <personal_name suuta Suta>
    <verb uvaacha said>
@@ -124,10 +121,7 @@ Examples of TGs:
    <pron me to_me>
 </dictionary>
 
--------------------------------------------------------------------
----------------------------- A TG with ----------------------------
---------------------- bits of a movie in tiers --------------------
--------------------------------------------------------------------
+## TGML with bits of a movie in tiers
 
 Examples:
 
