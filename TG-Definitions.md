@@ -1,8 +1,7 @@
-Define TGs in Five Ways:
+Define Translation Graphs in Five Ways:
 
-Mathematically  
-In a File  
-In SQL  
-As JSON  
-In code (JavaScript) data structures  
-
+(TG in Math)  
+(TG in TGML)   
+(TG in SQL)   
+(TG in JSON)  
+(TG in JS)  
