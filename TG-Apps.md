@@ -1,14 +1,17 @@
-		  Translation Graph Markup Language
-			      Applications
-			 by Tom Veatch, 2018
+# TG Functions, Tools, and Applications		
+
+## Functions
 
 Automatic and manual methods, either or both, can reasonably be
 used to operate on and use Translation Graphs.
 
-Reasonable operations would include segmenting, arc-labelling,
+Reasonable operations would include creating, writing, reading, segmenting, arc-labelling,
 translating, linking to segment pronunciations' audio files, etc.
 
+## Tools
+
 An initial formatter might for example:
+
 	* add begin/end nodes.
 	* optionally make the implicit arc explicit: 
           a single arc with that whole document's text as its label.
@@ -59,6 +62,8 @@ A word-by-word, phrase-by-phrase, or sentence-by-sentence translator might:
 	  Sanskrit (where graphemes are derived from both words at a
 	  word boundary) to sequences of (separated, "underlying")
 	  morphemes.
+
+## Applications
 
 A parameterizeable display system might:
 
@@ -163,8 +168,7 @@ A language-teaching system might:
 		* to learn isolated-word vs vernacular-conversational
                   pronunciation
 
-
-		  A Context of Application
+# A Context of Application
 
 An extended example might be helpful to see utility in this quite
 abstract system presentation.  Consider a context of historical
