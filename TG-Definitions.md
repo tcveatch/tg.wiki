@@ -5,10 +5,10 @@ for various purposes, including:
 
 (A) [Mathematically: as a certain type of set-theoretic object.](https://github.com/tcveatch/tg/wiki/TG-in-Math) to reason and prove theorems about these objects.
 
-(B) [TGML: in one or more text files using a translation graph markup
-    language, TGML](https://github.com/tcveatch/tg/wiki/TG-in-TGML) for long-term storage.
+(B) [TGML: in one or more text files using the Translation Graph Markup
+    Language](https://github.com/tcveatch/tg/wiki/TG-in-TGML) for long-term storage.
 
-(C) [SQL: in a set of structured database tables](https://github.com/tcveatch/tg/wiki/TG-in-SQL) for server-side processing and access
+(C) [SQL: in a set of structured database tables](https://github.com/tcveatch/tg/wiki/TG-in-SQL) for server-side processing and access.
 
 (D) [JSON: in a JSON encoded data structure](https://github.com/tcveatch/tg/wiki/TG-in-JSON) for transmission.
 
