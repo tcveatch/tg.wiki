@@ -18,9 +18,9 @@ SQL TABLE structure for representing a set of TGs follows:
 TABLES
 	MEMBERS
 --------------------  
-docs
+CREATE TABLE IF NOT EXISTS docs 
 	id: integer primary key
-	name/title: text
+	name: text 
 	author: text
 	URL: text
 	// content: text  NONOJESUS
