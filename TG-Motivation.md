@@ -147,3 +147,9 @@ A reader app would show the L2 original, allowing pointer-guided
 selection of parts the reader wants to learn more about, and
 deselection to indicate they got it. With use, the original becomes
 understandable to the learner.
+
+# TG vs AG
+
+This project is quite similar to Mark Liberman and Steven Bird's Annotation Graph concept. As I understand them, AGs require a primary and original document for which all the other tiers are annotations whereas Translation Graphs do not require a privileged tier, so that AGs are a proper subset of TGs. Consider for a motivating example, if the "original" is a set of image files of palm leaf document page photographs taken from archived materials, then it would hardly do to call the image set the primary sequence-determining document, when it is the underlying form that a transcriber would hope to extract that one would think is the intended message of the author. Similarly two video recordings of presentations of Hamlet may not have a primary/derived relationship; there the audio/video is a translation of the text.  Sometimes a discovered historical texts might each be derived from a hypothesized and non-extant original.  A reconstruction can hardly be a primary form of a document when it is the daughter forms that are used to reconstruct the unobserved parent.  
+
+Anyhow in TGs a set of arcs between another set of nodes form a directed acyclic graph with a single shared start and shared end node, all the content being on the arcs, the arcs being organized into tiers. Content may be text, referenced media (segments) etc. Corresponding content in different tiers can be considered as translations of one another, though translation is used loosely here, and perhaps correspondence is a better term. 
