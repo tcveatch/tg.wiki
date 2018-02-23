@@ -73,8 +73,7 @@ serves as an instructor, carrying on an ongoing dialog with the
 individual to know what they got out of it, the system should learn
 how comfortable you are with the elements of L2 as you work with it.
 
-
-	      Possible application examples and features:
+# Possible application examples and features:
 
 For example, an Apple TV remote control that you can click when you
 don't understand something in the recent history of the current media
