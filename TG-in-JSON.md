@@ -5,6 +5,7 @@ request a segment of a TG based on a set of node names between which,
 in the different tiers, content is requested, and the JSON form is able
 to equally represent such multi-tier segments and entire TGs.
 
+<PRE>
 /* an example of a tg in JSON, representing a poem, "Tom lvs Liz" with
  * a segmentation thereof into words
  */
@@ -43,3 +44,4 @@ tg = { // array of tier names, array of arrays of named arc objects, named-array
 	"D": {p: ["t0.a2","t1.a0"], s: [""     ,""     ] }
     }
 }; 
+</PRE>
