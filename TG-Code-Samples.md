@@ -1,3 +1,4 @@
+<PRE>
 // JavaScripting Translation Graphs
 // (c) Tom Veatch, 1/2/2018
 //
@@ -262,3 +263,5 @@ tg = { // array of tier names, array of arrays of named arc objects, named-array
 	"D": {p: ["t0.a2","t1.a0"], s: [""     ,""     ] }
     }
 }; 
+
+</PRE>
