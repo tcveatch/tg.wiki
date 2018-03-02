@@ -245,8 +245,7 @@ and translations, all displayed and prompted into the viewer's
 attention so that learning and understanding can be made as effortless
 as possible.
 
-
------------------------------------------------------------------------
+# Further discussion of applications, translations, renditions.
 
 Sometimes a differentially carefully spoken rendition might be a tier.
 The more renditions, the better, indeed, since translations are so
@@ -355,7 +354,8 @@ partly understanding native speakers can use similar controls over
 presentation of the Translation Graphs to turn the subtitles on and
 off.
 
--------------------------------------------------------------------
+## Application: Crowdsourcing translation
+
 After a request for a translation of a paper I wrote into French:
 
 I imagine providing a web UI for crowdsourcing translation tasks,
@@ -401,16 +401,15 @@ some language of permutation could be encoded in the graph so that
 word correspondences could be directly read out of it.  Meanwhile,
 not.
 
--------------------------------------------------------------------
-Consider an example workflow:
+# Application: an example workflow:
 
 * Create document
 
-  <tier><IMG file="IsopanisadImage.jpg"></tier>
+  \<tier\>\<IMG file="IsopanisadImage.jpg"\>\</tier\>
 
 * Block out as 5 lines or paragraphs, so far without content
 
-  <tier>[#p1][#p2][#p3][#p4][#p5][p5#]</tier>
+  \<tier\>[#p1][#p2][#p3][#p4][#p5][p5#]\</tier\>
 
 * (Perhaps apply image processing or OCR to create some intermediate
   forms to focus and support manual transcription.)
@@ -418,36 +417,36 @@ Consider an example workflow:
 * Fill in the paragraphs (here as Roman character glyphs encoded as
   ASCII but use your own charset & editor/text entry method):
 
-  <tier>
+  \<tier\>
  [#p1]Om puurnam adah puurnam idam
  [#p2]puurnaat puurnam udachyate
  [#p3]purnasya puurnam aadaayaa
  [#p4]purnam eva vashishyate
  [#p5]Om shaanti shaanti shaanti
  [p5#]
-  </tier>
+  \</tier\>
 
 * Segment into "words"
 
-  <tier>
+  \<tier\>
  [#p1][#w1]Om[#w2]puurnam[#w3]adah[#w4]puurnam[#w5]idam[w5#]
  [#p2][#w6]puurnaat[#w7]puurnam[#w8]udachyate[w8#]
  [#p3][#w9]purnasya[#w10]puurnam[#w11]aadaayaa[w11#]
  [#p4][#w12]purnam[#w13]eva[#w14]vashishyate[w14#]
  [#p5][#w15]Om[#w16]shaanti[#w16]shaanti[#w17]shaanti[w17#]
  [p5#]
-  </tier>
+  \</tier\>
 
 * Segment inflectional morphemes
 
-  <tier>
+  \<tier\>
  [#p1][#w1]Om[#w2]puurn[#m1]am[#w3]adah[#w4]puurn[#m2]am[#w5]idam[w5#]
  [#p2][#w6]puurn[#m3]aat[#w7]puurn[#m4]am[#w8]udachya[#m5]te[w8#]
  [#p3][#w9]purn[#m6]asya[#w10]puurn[#m7]am[#w11]aat[#m8]aayaa[w11#]
  [#p4][#w12]purn[#m9]am[#w13]eva[#w14]vashishya[#m10]te[w14#]
  [#p5][#w15]Om[#w16]shaanti[#w16]shaanti[#w17]shaanti[w17#]
  [p5#]
-  </tier>
+  \</tier\>
 
 * Enter dictionary entries:
    L1: Sanskrit.  L2: English
@@ -466,7 +465,7 @@ Consider an example workflow:
    shaanti -> peace
    
 * Populate morpheme translation tier automatically from dictionary
-  <tier>
+  \<tier\>
  [#p1][#w1]Om[#w2]whole,complete,perfect[#m1]nom.sg.
       [#w3]that[#w4]whole,complete,perfect[#m2]nom.sg.
       [#w5]this[w5#]
@@ -479,14 +478,14 @@ Consider an example workflow:
       [#w14]remain[#m10]pres.[w14#]
  [#p5][#w15]Om[#w16]peace[#w16]peace[#w17]peace[w17#]
  [p5#]
-  </tier>
+  \</tier\>
 
 * Manually select dictionary entries from the list given in a context.
   The display should show words with multiple entries in a highlighted
   form with a menu representing the options, and making the
   transcriber's job easier to select the preferred option.
 
-  <tier>
+  \<tier\>
  [#p1][#w1]Om[#w2]perfect[#m1]nom.sg.
       [#w3]that[#w4]perfect[#m2]nom.sg.
       [#w5]this[w5#]
@@ -499,11 +498,11 @@ Consider an example workflow:
       [#w14]remain[#m10]pres.[w14#]
  [#p5][#w15]Om[#w16]peace[#w16]peace[#w17]peace[w17#]
  [p5#]
-  </tier>
+  \</tier\>
 
 * Manually translate from translated morphemes to English phrasing:
 
-  <tier>
+  \<tier\>
  [#p1][#w1]Om.[#w2]That is perfect.
       [#w4]This is perfect[w5#]
  [#p2][#w6]From the perfect
@@ -516,7 +515,7 @@ Consider an example workflow:
       [#w16]Peace!
       [#w17]Peace![w17#]
  [p5#]
-  </tier>
+  \</tier\>
 
 * Automatic editing procedures (such as emacs macros or eLisp functions)
   should be made available and easily invoked to:
@@ -559,7 +558,7 @@ Consider an example workflow:
    puzzled and wants to understand the part they just heard but didn't
    understand.
    
------------------------------------------------------------------------
+# Application: A Business Model
 
 I had a vision while sleeping, evidently fitfully, of translation
 scholars as being like Uber drivers, and this system scaled into to
@@ -614,11 +613,13 @@ the most by teaching the most to the most. SAAS seems to win on this
 front.  Not inconvenient that an RDB be involved.  So perhaps this has
 the chance to become an internet startup.
 
-On the other hand perhaps this is all old tech inside s MT division
+On the other hand perhaps this is all old tech inside Googles MT division
 and we have nothing.  Whatever, it needs to go just to save some
 Sanskrit documents, and also I need to see the world through this lens
 because I'm so frustrated that I don't understand every single
 language when I hear it!
+
+# Application: An L2 Access Appliance, Etc.
 
 Indeed an ultimate target is live tech, where people use an L2 access
 and learning appliance to explore the world.  Maybe it will reside in
@@ -630,8 +631,8 @@ world.
 
 For action based learners, what do we offer?  There is a concept of
 shared performance of a play, a family or troupe downloads a shared
-play or document, and perhaps not phy is ally Co-present but as
-orchestrated by some TGish system, each takes t heir turn an records
+play or document, and perhaps not physically Co-present but as
+orchestrated by some TGish system, each takes their turn and records
 into the document their part.
 
 Or the TG UI can demand interactivity from the user, to learn what
