@@ -1,18 +1,12 @@
-Review content in README and wiki home page to have correct links to content and documentation.  
-Convert format to .md for PRE formatted text.  
-Find a link to the wiki from the open internet.  
+# To Do
+
 Assert requirements here or in issues.  
 
-1) Conceptual foundations, introduction, motivation, definition  
-   Examples, applications  
-   Linguist User workflow and manual  
-   SQL definition and insert/select code examples  
+1) SQL insert/select code examples
    JS API on client and server, read/write TGML,RDB,JSON,SQL  
-   Browser/Editor spec, code, drafts  
-   App example, app dev tools  
+   Browser/Editor code, drafts  
+   App dev tools, coded example 
    Milestones  
-   HTMLify or MDify docs.  
-   Onto GitHub  
 
 2) JS on client and server.  SQL/MySQL vs MongoDB vs NoSQL?
    JS suggests MEAN  MongoDB, Express.js, Angular.js, and Node.js.
@@ -38,10 +32,25 @@ Assert requirements here or in issues.
    hands on and train up without being an expert?  ?
 
 6) Does docinfo call out for improvements?
-   character encodings per tier? DG: Let all be utf-8.
    Default display methods per URL locator type? TV: define them in the browser.
 
 7) Am I stupid for not just going to the feet of the AG project and
    learning all their wise lessons?  Bird's NLTK, I read over
    recently, a bit of it, which was inspiring. Python, I guess.
      TV: maybe!
+
+# Done:
+
+Review content in README and wiki home page to have correct links to content and documentation.  
+Convert format to .md for PRE formatted text.  
+Find a link to the wiki from the open internet.  
+
+Conceptual foundations, introduction, motivation, definition  
+Examples, applications  
+Linguist User workflow and manual  
+SQL definition  
+Browser/Editor spec,
+App examples
+   HTMLify or MDify docs.  
+   Onto GitHub  
+Character encodings per tier? DG: Let all be utf-8.
