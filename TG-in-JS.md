@@ -9,6 +9,7 @@ read/write/traverse/modify a TG would be helpful.
 Sample JS code to create and initialize/serialize various TG data
 objects follows:
 
+<PRE>
 function At(from[],to[]) { // "At" a span: nodes define start/end within each tier.
     this.p[] = duplicateArray(from[]);
     this.s[] = duplicateArray(to[]);
@@ -127,6 +128,7 @@ function writeDocInfo(docinfo) {
 	        . i.tierlocs.join(',') . '">\n'
 	    ;
 };
+</PRE>
 
 It would be convenient, certainly, to have JS code that reads/writes
 TGML, JSON, and SQL, such that a TG in any one format can be converted
