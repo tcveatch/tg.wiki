@@ -1,16 +1,16 @@
-Summary:
+### Summary:
   * A TGML document defines a TG and comprises one or more text
     files each containing a header, and one or more tiers within
-    optional <TGML>..</TGML> tags.
-  * Classes are specified in <head class="..."> tags.
-  * A tier and its types are specified in <tier type="..">..</tier> tags.
-  * Nodes within a tier are enumerated with <node..>tags.
-  * Arcs within a tier are enumerated with <arc..>..</arc> tag pairs.
-  * Labels are simply the content arcs between <arc>..</arc> tag pairs.
+    optional \<TGML>..\</TGML\> tags.
+  * Classes are specified in \<head class="..."\> tags.
+  * A tier and its types are specified in \<tier type=".."\>..\</tier\> tags.
+  * Nodes within a tier are enumerated with \<node..\>tags.
+  * Arcs within a tier are enumerated with \<arc..\>..\</arc\> tag pairs.
+  * Labels are simply the content arcs between \<arc\>..\</arc\> tag pairs.
 
-Discussion:
+### Discussion:
 
-  The "in" specified in a <TGML in=".."> tag is used to specify the
+  The "in" specified in a \<TGML in=".."\> tag is used to specify the
   list of file names or URIs that the TG is to be found in.  A
   wellformed TG can incorporate a pre-existing TG without modifying
   the latter by specifying the latter's file name, along with its own
@@ -31,7 +31,7 @@ Discussion:
   the file name itself, and second the document author class, which
   defaults to the file owner's user name, if one is provided by the
   operating system, or "anonymous" if not.  A header is specified by a
-  single <header ..> tag with an optional </header> tag.  class=".."
+  single \<header ..\> tag with an optional \</header\> tag.  class=".."
   may be specified within the header tag, where .. is a
   comma-separated list of key:value pairs, where each key defines a
   kind of classification of the document, and the associated value
@@ -41,15 +41,15 @@ Discussion:
   followed by a tier body.
 
   Multiple tiers may be specified overlappingly ("simultaneously")
-  with multiple mutually including initial and final <tier..> and
-  </tier> tags so long as the tier bodies use all the same nodes in
+  with multiple mutually including initial and final \<tier..\> and
+  \</tier\> tags so long as the tier bodies use all the same nodes in
   the same order, and there is one arc for each tier linking each
   adjacent pair of nodes. (T T N A A N A A N A A /T /T suggests the
   pattern.)
   
-  If <tier..>..</tier> tags are not found, then the entire file
+  If \<tier..\>..\</tier\> tags are not found, then the entire file
   remainder is considered as a single tier with tier name tn=0.  If no
-  type is specified explicitly in a <tier type="..."> tag, then
+  type is specified explicitly in a \<tier type="..."\> tag, then
   type="ref:auto,charset:utf-8" is inferred.
 
     Note: ref:auto is intended to mean that the data in the label,
@@ -96,16 +96,16 @@ Discussion:
   nodes, or arcs is equivalent to the following explicit markup, with
   $variables reconstituted in the obvious way.
   
-  <TGML in="$filename.txt">
-   <header class="title:$filename.txt,author:$username">
-   <tier tn=0 type="ref:auto,charset:utf-8,sep:''">
-    <node nn=0>
-    <arc t=0 P=0 S=-1>
+  \<TGML in="$filename.txt"\>
+   \<header class="title:$filename.txt,author:$username"\>
+   \<tier tn=0 type="ref:auto,charset:utf-8,sep:''"\>
+    \<node nn=0\>
+    \<arc t=0 P=0 S=-1\>
      $file_contents
-    </arc>
-    <node nn=-1>
-   </tier>
-  </TGML>
+    \</arc\>
+    \<node nn=-1\>
+   \</tier\>
+  \</TGML\>
   
   Each node is a <node> tag with optional node name, nn=".." item(s)
   giving the node's name(s), each of which is unique within the entire
@@ -129,7 +129,7 @@ Discussion:
   would remain constant under a node renaming operation, the
   significance of a node as both sentence boundary and word boundary,
   for example, could be lost unless the node name retained that
-  information, as exemplified in <node nn="#w25,#s3">, which would be
+  information, as exemplified in \<node nn="#w25,#s3"\>, which would be
   a way to name a node that precedes word 25 and at the same time
   sentence 3.  If a node has multiple names, which may show up
   independently in various tiers, that node is the same node no matter
@@ -179,7 +179,7 @@ Discussion:
   tier which also shares A's start and end nodes.  It refers to the
   content by tier and node names, thus:
   
-  <arc tn=$thist an=$thisa fromt=$tiername joinc=',' P=$P S=$S></arc>
+  \<arc tn=$thist an=$thisa fromt=$tiername joinc=',' P=$P S=$S\>\</arc\>
 
   If joinc is '' or unspecified, then the arcs from $P to $S are
   copied into the referring/receiving tier, using the same nodes. If
@@ -201,7 +201,7 @@ Discussion:
   arc's start node and its end node which nodes of course need to be
   on both tiers. Exemplified as:
 
-  <arc t=$derivedtier P=$P S=$S fromt=$sourcetier by="join(' ')"></arc>
+  \<arc t=$derivedtier P=$P S=$S fromt=$sourcetier by="join(' ')"\>\</arc\>
 
   This asserts that in the $derivedtier, the contents of the
   $sourcetier would be taken between the same nodes, all the
@@ -224,9 +224,9 @@ expected to be simple, though "split on space" is simple enough that
 TGML could imaginably, though non-transparently, be twisted into a
 form that it could do something like this:
   
-     <node nn=100>
+     \<node nn=100\>
      `generate_arcs_and_nodes(fromt,100,101,"a100.","n100.")`
-     <node nn=101>
+     \<node nn=101\>
 
 If TGML were extended to understand backquotes as execution contexts
 and arbitrary function calls, such as what a JavaScript integration
@@ -249,7 +249,7 @@ definition.  For now.
 * Finally, an empty arc may also be useful especially in partial
   translations/annotations.  Thus,
 
-  <tier type="Veatch Comments"><node nn=10>blablabla<node nn=11></tier>
+  \<tier type="Veatch Comments"\>\<node nn=10\>blablabla\<node nn=11\>\</tier\>
 
   may be filled in with empty (contentless) arcs between start and end
   nodes and the given annotation (i.e., from 0 to 10 and 11 to -1).
