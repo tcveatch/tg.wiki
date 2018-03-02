@@ -1,12 +1,12 @@
-Review github upload:  
+Review github upload.
 File names and structure,  
 Review content in README and wiki home page to have correct links to content and documentation.  
 Convert format to .md for <PRE> formatted text.  
 Find a link to the wiki from the open internet.  
 Assert requirements here or in issues.  
 
-1)*Conceptual foundations, introduction, motivation, definition  
-  *Examples, applications  
+1) Conceptual foundations, introduction, motivation, definition  
+   Examples, applications  
    Linguist User workflow and manual  
    SQL definition and insert/select code examples  
    JS API on client and server, read/write TGML,RDB,JSON,SQL  
