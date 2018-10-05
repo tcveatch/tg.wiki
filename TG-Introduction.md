@@ -12,9 +12,9 @@ though they correspond with one another.  The correspondences are
 defined by sharing boundaries across levels in the internal
 segmentation of each level.
 
-The TGML concept enables multiple-file representation of TGs such that
+The TGML concept enables representation of TGs such that
 data of any type representing segments may be aligned together as they
-correspond with one another sequentially in a document.
+correspond with one another sequentially in a document.  
 
 Segmentation and grouping are defined by nodes and arcs in a simple,
 DAG ("directed acyclic graph", ignore this name if it is puzzling), or
@@ -37,3 +37,8 @@ time-stamps, perhaps player or other information), or, an audio
 recording of one of a thousand instances of the word "OK", by a
 study's many speakers in various natural contexts of occurrence.
 
+The interconvertible forms of any single TG include forms suitable 
+for transmission (JSON), for storage in single or multiple text files 
+(TGML) or in relational database tables, and for manipulation in code 
+using programming language data structures, all representing the same 
+logical/mathematical object. 
