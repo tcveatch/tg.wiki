@@ -75,6 +75,8 @@ how comfortable you are with the elements of L2 as you work with it.
 
 # Possible application examples and features:
 
+## Huh? Button on the Remote Control
+
 For example, an Apple TV remote control that you can click when you
 don't understand something in the recent history of the current media
 playback; if it's media annotated with this kind of data, and the
@@ -83,12 +85,16 @@ then the video can pause, an Interlinear Glossed Text (IGT) analysis
 can be displayed, and the user can browse until they learn what they
 want, and click onward to continue.
 
+## Twitter Multilinguality
+
 Dave Graff's idea: This could applied to multi-lingual Twitter
 feeds.  People who want to understand the L2 twitter data (and authors
 who want to be understood) might contribute a lot of data checking and
 editing to such a system.  Getting the community usefulness going,
 after some critical mass is achieved, with live dictionaries, live
 algorithms, and humans involved, it could become quite useful to all.
+
+## Star Trek Universal Language Teacher
 
 Tom continues: I want anyone to go into an L2 situation and be
 maximally supported to learn and understand what they don't know.
@@ -139,14 +145,25 @@ original L2 form.
    puzzled and wants to understand the part they just heard but didn't
    understand.
 
+## Enhanced live-into-YOUR-language Subtitling (e.g. for YouTube)  
+
 A YouTube app with a TG from its original L2 language to the L1
 language of various learner populations, would show the video with
 IGTs scrolling below.
+
+## L2 Reader
 
 A reader app would show the L2 original, allowing pointer-guided
 selection of parts the reader wants to learn more about, and
 deselection to indicate they got it. With use, the original becomes
 understandable to the learner.
+
+## Group PlayReading App for Russell to share with children
+
+From a recent Inventions disclosure, put a play into a TG, tagging lines with characters and including media forms for
+words and turns.  Then provide an app to be shared among a set of character-playing users (not necessarily co-present) to view the TG simultaneously, to track along as different users read out their turn.  Bounce a ball along the text with audio to phone alignment and phone to orthography rough alignment so all can follow along.  Highlight locally one's own turn, separate from the bouncing ball.  Enable audio prompting of users (bouncing ball to follow what they say not what the prompt says) so illiterates and the blind can participate.
+
+Learn to read by playing a role and watching what is spoken follow the bouncing ball. This should teach reading better than current school methods as it provides the rich context required for implicit learning. See readright from Shelton WA
 
 # TG vs AG
 
