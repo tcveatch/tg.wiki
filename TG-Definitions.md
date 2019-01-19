@@ -1,7 +1,7 @@
 #                    Translation Graph Definition
 
 A Translation Graph is definable in five interconvertible forms,
-for various purposes, including:
+each form having its respective purpose, as follows:
 
 (A) [Mathematically: as a certain type of set-theoretic object.](https://github.com/tcveatch/tg/wiki/TG-in-Math) to reason and prove theorems about these objects.
 
